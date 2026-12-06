@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.dump
+*.sql.gz
+*.zip
+*.csv
+private-*.json
+*.log
+.nas-credentials
+__pycache__/
