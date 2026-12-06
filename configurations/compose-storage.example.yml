@@ -1,0 +1,31 @@
+# Merge into official Immich Compose; not standalone.
+services:
+  immich-server:
+    restart: "no"
+    volumes:
+      - type: bind
+        source: ${UPLOAD_LOCATION}
+        target: /data
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /mnt/nasphotos/Photos
+        target: /photos/library
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /mnt/nasphotos/MobileBackup
+        target: /photos/mobile
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: /mnt/nasphotos/CloudPhotos
+        target: /photos/google
+        read_only: true
+        bind:
+          create_host_path: false
+# Keep official localtime and other required mounts.
+# UPLOAD_LOCATION=/mnt/naswrite/ImmichStorage
+# DB_DATA_LOCATION=./postgres
