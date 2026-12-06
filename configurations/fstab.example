@@ -1,0 +1,3 @@
+# Documentation-only NAS address; replace before use.
+//192.0.2.26/share /mnt/nasphotos cifs credentials=/root/.nas-credentials,ro,_netdev,nofail,x-systemd.automount 0 0
+//192.0.2.26/share /mnt/naswrite cifs credentials=/root/.nas-credentials,rw,uid=1000,gid=1000,_netdev,nofail,x-systemd.automount 0 0
