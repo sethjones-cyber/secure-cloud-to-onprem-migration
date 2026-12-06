@@ -97,3 +97,13 @@ Linux administration, Docker Compose, SMB/CIFS, systemd, Netplan, PostgreSQL bac
 - [PostgreSQL backup](https://www.postgresql.org/docs/14/backup.html)
 
 Public evidence is summarized from the deployment session. Raw logs, private paths, credentials and family media are intentionally excluded.
+
+## Repository navigation
+- [Architecture](documentation/architecture.md)
+- [Migration methodology](documentation/migration-methodology.md)
+- [Security controls](documentation/security-controls.md)
+- [Troubleshooting](documentation/troubleshooting.md)
+- [Backup validation](documentation/backup-validation.md)
+- [Sanitized configuration examples](configurations/README.md)
+- [Reusable scripts](scripts/README.md)
+- [Evidence inventory](screenshots/README.md)
